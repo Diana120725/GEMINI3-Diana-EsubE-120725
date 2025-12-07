@@ -1,0 +1,5 @@
+{
+  "name": "TFDA MD E-submission Dashboard",
+  "description": "Interactive dashboard presenting the TFDA Medical Device E-submission system statistics, timeline, and process flow.",
+  "requestFramePermissions": []
+}
